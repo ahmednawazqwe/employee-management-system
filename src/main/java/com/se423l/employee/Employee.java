@@ -26,7 +26,7 @@ public class Employee {
     }
 
     public double calculateSalaryBonus() {
-        double bonusRate = monthlySalary < 100000.0 ? 0.10 : 0.15;
+        double bonusRate = monthlySalary < 100000.0 ? 0.10 : 0.20;
         return monthlySalary * bonusRate;
     }
 
