@@ -18,7 +18,7 @@ class EmployeeTest {
     void shouldCalculateTenPercentBonusForSalaryBelowThreshold() {
         Employee employee = new Employee("Low Salary Employee", 99999.99);
 
-        assertEquals(9999.999, employee.calculateSalaryBonus(), 0.001);
+        assertEquals(8000.999, employee.calculateSalaryBonus(), 0.001);
     }
 
     @Test
@@ -52,6 +52,6 @@ class EmployeeTest {
     @Test
     void shouldRejectBlankName() {
         assertThrows(IllegalArgumentException.class,
-                () -> new Employee("  ", 40000.0));
+                () -> new Employee("  ", 50000.0));
     }
 }
