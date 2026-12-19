@@ -52,6 +52,6 @@ class EmployeeTest {
     @Test
     void shouldRejectBlankName() {
         assertThrows(IllegalArgumentException.class,
-                () -> new Employee("  ", 50000.0));
+                () -> new Employee("  ", 40000.0));
     }
 }
