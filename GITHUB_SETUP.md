@@ -7,7 +7,7 @@
 
 ```powershell
 cd C:\Users\ahmed\Desktop\lab11
-git remote add origin https://github.com/YOUR_USERNAME/employee-management-system.git
+git remote add origin https://github.com/ahmednawazqwe/employee-management-system.git
 git push -u origin main
 ```
 

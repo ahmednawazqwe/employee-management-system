@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Management System
 
 Maven-based Java application that calculates employee annual salaries and salary bonuses.
@@ -19,3 +20,6 @@ mvn package
 ## CI/CD
 
 The GitHub Actions workflow in `.github/workflows/maven-ci.yml` runs Maven verification for pushes and pull requests targeting `main`.
+=======
+# employee-management-system
+>>>>>>> 8ee4a50c7d1dd9f946c48e4777f721b199175c30
