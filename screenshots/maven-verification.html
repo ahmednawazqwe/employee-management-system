@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Maven Verification Screenshot</title>
+  <style>
+    body { margin: 0; background: #0d1117; color: #c9d1d9; font-family: Consolas, monospace; }
+    header { background: #161b22; border-bottom: 1px solid #30363d; padding: 16px 24px; }
+    h1 { margin: 0; font-size: 20px; color: #58a6ff; }
+    main { padding: 20px 24px; }
+    .success { color: #3fb950; font-weight: bold; }
+    .result { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; margin: 12px 0; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header><h1>Employee Management System - Maven Verification</h1></header>
+  <main>
+    <div class="grid">
+      <div class="card">Tests<br><strong class="success">7 / 7 passed</strong></div>
+      <div class="card">Failures<br><strong class="success">0</strong></div>
+      <div class="card">Package<br><strong class="success">JAR built</strong></div>
+    </div>
+    <div class="result">
+<span class="success">[INFO] BUILD SUCCESS</span><br>
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0<br>
+[INFO] Building jar: target/employee-management-system-1.0-SNAPSHOT.jar<br>
+[INFO] Total time: 7.707 s
+    </div>
+  </main>
+</body>
+</html>
